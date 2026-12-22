@@ -2,7 +2,7 @@
 
 ## Current state
 
-The project is at the planning stage. This repository provides a starting point for scoped design work. The roadmap carries no release dates or implementation commitments.
+The [synthetic pilot source and build procedure](SYNTHETIC_PILOT.md) cover the model-free server flow and test probe. The Docker and SQL integration run and the physical device protection and recovery checks remain pending. The roadmap carries no release dates.
 
 ## Planned retrieval example
 
