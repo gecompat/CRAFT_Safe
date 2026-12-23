@@ -1,7 +1,13 @@
 # CRAFT Safe
 
-CRAFT Safe is a planned optional vault for people who need to store and retrieve highly sensitive personal information, including passwords.
+CRAFT Safe is a planned optional vault for people who need to store and retrieve highly sensitive personal information, such as passwords. It is part of the [CRAFT Universe](https://github.com/gecompat/CRAFT#craft-universe). CRAFT provides shared identity services, while Safe is responsible for vault storage, authorized retrieval, and recovery.
 
-The planned workflow keeps vault contents out of language models and MCP responses. To retrieve an item, the user opens a protected CRAFT client and authorizes the request there. The vault is designed to work within the CRAFT Universe, with CRAFT providing shared identity services.
+## How a protected retrieval would work
 
-This repository currently contains the project orientation and planning baseline. Start with the [planned retrieval example and roadmap](docs/PLAN.md). Contributors can find the repository's working rules in [AGENTS.md](AGENTS.md).
+Suppose you need the password for a fictional account. You open the protected CRAFT client and authorize that specific retrieval. CRAFT provides your identity, and the client checks your current access before showing the entry. You can then explicitly choose to copy the value. The planned local workflow supports direct retrieval without an external push notification.
+
+Vault contents stay out of language models. The Model Context Protocol (MCP) returns no vault contents, search results, or indication that a record exists. The design calls for the application to encrypt vault contents before storing them in SQL Server. Recovery planning covers key custody and device enrollment, including how restoring an older backup preserves current access decisions and deletions.
+
+## Start here
+
+The public repository contains documentation for a planned product. There is no Safe application to install or run here. Read the [planned retrieval example](docs/PLAN.md#planned-retrieval-example) to see when the client asks for authorization and what a generic notification would reveal. Contributors can find the repository's working rules in [AGENTS.md](AGENTS.md).
