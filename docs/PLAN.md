@@ -25,3 +25,11 @@ The proposed notification is an optional convenience. Retrieval in either workfl
 ## CRAFT responsibilities
 
 CRAFT Safe owns vault storage, retrieval and recovery. CRAFT provides common identity and related platform services. CRAFT Shared can provide reusable components under agreed contracts. CRAFT Archive handles documents explicitly assigned to it.
+
+## Optional external integrations
+
+Consider an existing identity or secret-management component only for a defined function that fits the protection requirements. Prefer the smallest useful interface and assess its permissions, data transfers, lifecycle and recovery implications before selection. An external connection requires separate approval. Safe's protected local workflow must work independently of an external application.
+
+For each approved connection, identify the authority for identity, vault records, metadata and access decisions. Scope reads and writes separately in each direction. Using an external identity provider establishes identity within its approved scope. Retrieval still requires a current authorization check in the protected client. An integration may exchange only the data and metadata explicitly approved for that purpose. Keep vault contents, sensitive queries, retrieval results and indications of record existence within the protection boundary. The restrictions on models, routers, MCP and external chats apply to every provider and fallback.
+
+Any proposal involving transfer of vault records needs separate review of the protection level, custody and recovery, including how revocations and deletions survive a restore. The planned local high-security workflow and the optional neutral notification follow the [planned retrieval example](#planned-retrieval-example).
