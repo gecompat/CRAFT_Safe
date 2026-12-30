@@ -4,7 +4,7 @@ CRAFT Safe is a planned optional vault for people who need to store and retrieve
 
 ## How a protected retrieval would work
 
-Suppose you need the password for a fictional account. You open the protected CRAFT client and authorize that specific retrieval. CRAFT provides your identity, and the client checks your current access before showing the entry. You can then explicitly choose to copy the value. The planned local workflow supports direct retrieval without an external push notification.
+Suppose you need the password for a fictional account. You open the protected CRAFT client and authorize that specific retrieval. CRAFT provides your identity, and the client checks your current access before showing the entry. The planned high-security workflow uses local retrieval, a protected display and no system-wide copy or external push. Any later copy option needs its own protection checks.
 
 Vault contents stay out of language models. The Model Context Protocol (MCP) returns no vault contents, search results, or indication that a record exists. The design calls for the application to encrypt vault contents before storing them in SQL Server. Recovery planning covers key custody and device enrollment, including how restoring an older backup preserves current access decisions and deletions.
 
